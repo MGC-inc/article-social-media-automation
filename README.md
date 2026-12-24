@@ -2,7 +2,7 @@
 
 そのお店から私に連絡が来るのは初めてです。でも、ほかのお店からそっくりな文面が何度も届いてるんですよね。
 
-この記事で使ったものです。記事: https://ai-sns-site.pages.dev/a/social-media-automation
+この記事に合わせて用意したものです。記事:https://ai-sns-site.pages.dev/a/social-media-automation
 
 ## 試す
 
