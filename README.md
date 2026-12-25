@@ -15,7 +15,7 @@ Claude Code か Codex に、こう頼んでください。
 | どこ | 何 |
 |---|---|
 | [`reply-side-by-side/`](reply-side-by-side/) | 返事の下書きを、質問と並べて読む見本 |
-| [`data/form-test.csv`](data/form-test.csv) | フォームの試験でも、私たちが試したのは入力までです。 |
+| [`data/form-test.csv`](data/form-test.csv) | 残りの13件は、「入力済み」になりませんでした。 |
 | [`sources.md`](sources.md) | 記事に出てきた事実の出典 |
 
 ふだん使っているCLIの一式は [one-chat-kit](https://github.com/MGC-inc/one-chat-kit) にあります。MITライセンス。使ってみて分かったことがあれば、Issues に書いてもらえるとうれしいです。
